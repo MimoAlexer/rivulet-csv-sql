@@ -1,0 +1,7 @@
+city,cents,note
+Oslo,450,"Tea, green"
+"London, UK",300,"Size ""L"""
+Oslo,,Pending
+"London, UK",125,"First line
+second line"
+Oslo,-50,Refund
